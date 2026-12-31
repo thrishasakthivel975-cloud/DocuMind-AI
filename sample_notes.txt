@@ -1,0 +1,11 @@
+DocuMind AI sample document
+
+Retrieval-Augmented Generation (RAG) is a method that combines information retrieval with text generation. It first searches a collection of documents for relevant information. The retrieved information is then provided to a language model as context for generating an answer.
+
+Document chunking divides long documents into smaller sections. Smaller chunks make it easier to retrieve only the information relevant to a question. Overlap between chunks helps preserve context across chunk boundaries.
+
+Embeddings are numerical representations of text. Texts with similar meanings often have vectors that are close together in the embedding space. A retrieval system can compare the embedding of a question with document chunk embeddings to find relevant passages.
+
+Cosine similarity measures the angle between two vectors. It is commonly used to compare text embeddings. A higher cosine similarity generally indicates that two text vectors are more semantically related.
+
+A RAG application should show the sources used to answer a question. If the uploaded documents do not contain the answer, the application should clearly say that the information was not found rather than inventing an answer.
